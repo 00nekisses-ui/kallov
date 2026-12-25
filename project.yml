@@ -1,0 +1,19 @@
+name: Calculator
+options:
+  bundleIdPrefix: com.ivan
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Calculator:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ivan.calculator
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
